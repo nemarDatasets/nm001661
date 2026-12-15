@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "KIMHu: A Kinematic, Imaging and electroMyography dataset for Human muscular manipulation index prediction",
-  "description": "A BIDS-formatted subset of the KIMHu dataset containing raw surface electromyography (EMG) from 20 participants performing two upper-limb exercises, one in the frontal plane and one in the transverse plane. It comprises 40 continuous recordings of four muscles (ECU, FCU, biceps brachii, medius deltoid) sampled at 1500 Hz and converted to BDF from the V2 ScienceDB release. The original dataset supports prediction of the human muscular manipulability index.",
-  "methods_description": "Surface EMG was recorded at 1500 Hz with a Noraxon Mini DTS from four muscles: extensor carpi ulnaris, flexor carpi ulnaris, biceps brachii and medius deltoid. Participants performed frontal-plane (T1) and transverse-plane (T2) upper-limb exercises. Recordings were converted to BDF without filtering, re-referencing or resampling, and source markers were preserved as events.",
+  "description": "This dataset is a BIDS-formatted subset of KIMHu containing raw surface electromyography recordings from 20 participants performing two upper-limb exercises, one in the frontal plane and one in the transverse plane. It holds 40 continuous recordings of four muscles (ECU, FCU, biceps brachii, medius deltoid) sampled at 1500 Hz and converted to BDF, with source markers preserved as events. It supports prediction of the human muscular manipulability index.",
+  "methods_description": "Surface EMG was recorded at 1500 Hz with a Noraxon Mini DTS from the extensor carpi ulnaris, flexor carpi ulnaris, biceps brachii and medius deltoid while participants performed frontal-plane (T1) and transverse-plane (T2) exercise sequences. The source MAT files were converted to BDF without filtering, re-referencing or resampling. Trailing all-NaN padding was removed.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -48,7 +48,7 @@
       "term": "kinematics"
     },
     {
-      "term": "BDF"
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "a5a3d5a28101d39e73b6939befe05a9f135a09cfc9123a4cc52a64460bb2808b"
+  "source_hash": "0914de039d45c8c3e8574e24a8537419f1c2e033b92c20becd8a28101a78b30a"
 }
