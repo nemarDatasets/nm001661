@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "KIMHu: A Kinematic, Imaging and electroMyography dataset for Human muscular manipulation index prediction",
+  "description": "A BIDS-formatted subset of the KIMHu dataset containing raw surface electromyography (EMG) from 20 participants performing two upper-limb exercises, one in the frontal plane and one in the transverse plane. It comprises 40 continuous recordings of four muscles (ECU, FCU, biceps brachii, medius deltoid) sampled at 1500 Hz and converted to BDF from the V2 ScienceDB release. The original dataset supports prediction of the human muscular manipulability index.",
+  "methods_description": "Surface EMG was recorded at 1500 Hz with a Noraxon Mini DTS from four muscles: extensor carpi ulnaris, flexor carpi ulnaris, biceps brachii and medius deltoid. Participants performed frontal-plane (T1) and transverse-plane (T2) upper-limb exercises. Recordings were converted to BDF without filtering, re-referencing or resampling, and source markers were preserved as events.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Óscar G. Hernández": {
       "orcid": "0000-0003-3577-0411"
@@ -24,6 +29,28 @@
       "orcid": "0000-0002-7830-2661"
     }
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "upper limb"
+    },
+    {
+      "term": "muscular manipulability index"
+    },
+    {
+      "term": "kinematics"
+    },
+    {
+      "term": "BDF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.57760/sciencedb.01902",
@@ -46,14 +73,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "KIMHu: A Kinematic, Imaging and electroMyography dataset for Human muscular manipulation index prediction",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "112 MB (41 files)"
   ],
@@ -64,29 +88,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "A BIDS-formatted subset of the KIMHu dataset containing raw surface electromyography (EMG) recordings from 20 participants performing two upper-limb exercises, one in the frontal plane and one in the transverse plane. Each of the 40 recordings has four channels (ECU, FCU, biceps brachii, medial deltoid) sampled at 1500 Hz, converted from the V2 ScienceDB release to BDF. The data support prediction of the human muscular manipulability index.",
-  "methods_description": "Surface EMG was recorded at 1500 Hz from the extensor carpi ulnaris, flexor carpi ulnaris, biceps brachii and deltoideus medius using a Noraxon Mini DTS. Participants performed frontal-plane (T1) and transverse-plane (T2) upper-limb exercise sequences. Conversion to BDF applied no filtering, re-referencing or resampling, and trailing all-NaN padding was trimmed.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "upper limb"
-    },
-    {
-      "term": "muscular manipulability index"
-    },
-    {
-      "term": "kinematics"
-    },
-    {
-      "term": "BDF"
-    }
-  ],
-  "source_hash": "f24992362051676a3a64861661aeb8cd9e5161346e3d8b76cca487df9076a46d"
+  "source_hash": "a5a3d5a28101d39e73b6939befe05a9f135a09cfc9123a4cc52a64460bb2808b"
 }
