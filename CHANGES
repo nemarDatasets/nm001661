@@ -1,3 +1,5 @@
+1.0.2 2026-12-15
+  - Complete the event dictionary with the source Phase label and converter event ID 2.
 1.0.1 2026-12-15
   - Correct EMG placement and channel units, remove undocumented filter defaults, document event columns and empty demographic schema, and reconcile sidecar duration to BDF headers.
 1.0.0 2026-12-15

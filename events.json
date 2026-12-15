@@ -10,13 +10,15 @@
   "trial_type": {
     "Description": "Verbatim source markerNames label.",
     "Levels": {
-      "Marker": "Source label Marker; physiological or task meaning not documented upstream."
+      "Marker": "Source label Marker; physiological or task meaning not documented upstream.",
+      "Phase": "Source label Phase; physiological or task meaning not documented upstream."
     }
   },
   "value": {
     "Description": "Integer event ID assigned by mne-bids for the source marker label; not an upstream condition code.",
     "Levels": {
-      "1": "Marker"
+      "1": "Marker",
+      "2": "Phase"
     }
   },
   "sample": {
