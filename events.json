@@ -1,0 +1,25 @@
+{
+  "onset": {
+    "Description": "Source marker onset relative to the recording start.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Markers are instantaneous; duration is zero.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Verbatim source markerNames label.",
+    "Levels": {
+      "Marker": "Source label Marker; physiological or task meaning not documented upstream."
+    }
+  },
+  "value": {
+    "Description": "Integer event ID assigned by mne-bids for the source marker label; not an upstream condition code.",
+    "Levels": {
+      "1": "Marker"
+    }
+  },
+  "sample": {
+    "Description": "Zero-based sample index corresponding to the marker onset at 1500 Hz."
+  }
+}
