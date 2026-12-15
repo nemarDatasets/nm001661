@@ -1,0 +1,5 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+ECU	EMG	V	0.0	750.0	Extensor Carpi Ulnaris, uV	1500.0	good	n/a
+FCU	EMG	V	0.0	750.0	Flexor Carpi Ulnaris, uV	1500.0	good	n/a
+BB	EMG	V	0.0	750.0	Bicep Branchii, uV	1500.0	good	n/a
+DM	EMG	V	0.0	750.0	Deltoideus Medius, uV	1500.0	good	n/a

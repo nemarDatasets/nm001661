@@ -1,0 +1,29 @@
+{
+  "Name": "KIMHu: A Kinematic, Imaging and electroMyography dataset for Human muscular manipulation index prediction",
+  "BIDSVersion": "1.11.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Óscar G. Hernández",
+    "Jose M. Lopez-Castellanos",
+    "Carlos A. Jara",
+    "Gabriel J. Garcia",
+    "Andres Ubeda",
+    "Vicente Morell-Gimenez",
+    "Francisco Gomez-Donoso"
+  ],
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the Declaration of Helsinki, and approved by the Ethics Committee of University of Alicante (protocol code UA-2021-06-21-01, approved on 29 June 2021."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.57760/sciencedb.01902",
+      "URL": "https://www.scidb.cn/en/detail?dataSetId=2f68a8f8377b41aba79ce53104dc3ca6&version=V2",
+      "Version": "V2"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-023-02031-3"
+  ]
+}

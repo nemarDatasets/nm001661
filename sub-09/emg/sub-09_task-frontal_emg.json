@@ -1,0 +1,21 @@
+{
+  "TaskName": "frontal",
+  "Manufacturer": "Noraxon",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 172.79933333333332,
+  "RecordingType": "continuous",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "TODO FIXME please complete this field",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 4,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Upper-limb exercise in the frontal plane; Test 1 in the source paper Figure 2.",
+  "ManufacturersModelName": "Mini DTS"
+}
