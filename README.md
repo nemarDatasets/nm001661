@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001661-blue)](https://doi.org/10.82901/nemar.nm001661)
+
 Raw surface EMG subset of KIMHu: 40 continuous recordings from 20 participants performing two upper-limb exercises, converted from the V2 ScienceDB release to BDF.
 
 # KIMHu: A Kinematic, Imaging and electroMyography dataset for Human muscular manipulation index prediction
