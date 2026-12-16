@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "KIMHu: A Kinematic, Imaging and electroMyography dataset for Human muscular manipulation index prediction",
-  "description": "This dataset is a BIDS-formatted subset of KIMHu containing raw surface electromyography recordings from 20 participants performing two upper-limb exercises, one in the frontal plane and one in the transverse plane. It holds 40 continuous recordings of four muscles (ECU, FCU, biceps brachii, medius deltoid) sampled at 1500 Hz and converted to BDF, with source markers preserved as events. It supports prediction of the human muscular manipulability index.",
-  "methods_description": "Surface EMG was recorded at 1500 Hz with a Noraxon Mini DTS from the extensor carpi ulnaris, flexor carpi ulnaris, biceps brachii and medius deltoid while participants performed frontal-plane (T1) and transverse-plane (T2) exercise sequences. The source MAT files were converted to BDF without filtering, re-referencing or resampling. Trailing all-NaN padding was removed.",
+  "description": "This dataset is the raw surface electromyography (EMG) subset of KIMHu, comprising 40 continuous recordings from 20 participants performing two upper-limb exercises (frontal-plane and transverse-plane sequences). Four muscles were recorded (ECU, FCU, biceps brachii, medius deltoid) at 1500 Hz. The data were converted from the ScienceDB V2 release to BDF format, with source markers preserved as events.",
+  "methods_description": "Surface EMG was recorded with a Noraxon Mini DTS at 1500 Hz from four channels: extensor carpi ulnaris, flexor carpi ulnaris, biceps brachii and medius deltoid. Each participant performed a frontal-plane task (T1) and a transverse-plane task (T2). Recordings were converted from MAT to 24-bit BDF without filtering, re-referencing or resampling. Trailing all-NaN padding was trimmed.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,10 +36,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "surface EMG"
+      "term": "EMG"
     },
     {
-      "term": "upper limb"
+      "term": "Upper Extremity",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D034941"
     },
     {
       "term": "muscular manipulability index"
@@ -48,7 +51,7 @@
       "term": "kinematics"
     },
     {
-      "term": "BIDS"
+      "term": "BDF"
     }
   ],
   "related_identifiers": [
@@ -86,7 +89,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "0914de039d45c8c3e8574e24a8537419f1c2e033b92c20becd8a28101a78b30a"
+  "source_hash": "b34ea772608b0799c00dbcf1263ffcf9428ed2f9e1e0f2ec58e358d310b8b76d"
 }
